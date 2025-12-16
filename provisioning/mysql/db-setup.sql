@@ -1,0 +1,4 @@
+CREATE DATABASE accounts;
+CREATE USER 'admin'@'%' IDENTIFIED BY 'admin123';
+GRANT ALL PRIVILEGES ON accounts.* TO 'admin'@'%';
+FLUSH PRIVILEGES;
